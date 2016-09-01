@@ -7,7 +7,7 @@ Para colaboração com o repositório, deve-se consultar as Issues do repositór
 * Recomenda-se a documentação do Flask http://flask.pocoo.org/, que é a microframework utilizada junto ao python.
 * Os pacotes python utilizados utilizados devem ser adicionados ao arquivo 'requirements.txt', caso não possua alguns dos pacotes instalados pode-se instalá-lo a partir do comando:
 
-`pip install nomedopacote<br/>`
+`pip install nomedopacote`
 
 * Para executar o sistema localmente, deve-se no diretório do projeto executar o comando: 
 
